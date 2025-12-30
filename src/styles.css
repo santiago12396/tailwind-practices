@@ -16,4 +16,18 @@
   a {
     @apply mt-3 inline-block text-blue-600 hover:underline;
   }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .form-control {
+    @apply rounded-md border border-gray-600 bg-transparent px-4 py-3 text-white transition-colors outline-none invalid:border-pink-500 invalid:text-pink-500 focus:outline-solid valid:focus:outline-purple-600;
+  }
+
+  .text-error {
+    @apply invisible text-sm text-pink-500 peer-invalid:visible;
+  }
 }

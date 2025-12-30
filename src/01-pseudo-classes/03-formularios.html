@@ -22,7 +22,7 @@
           id="username"
           value="JuanCarlos"
           disabled
-          class="mb-2 rounded-md border border-gray-600 bg-transparent px-4 py-3 text-gray-400 outline-none"
+          class="mb-2 rounded-md border border-gray-600 bg-transparent px-4 py-3 text-gray-400 outline-none disabled:cursor-not-allowed disabled:bg-gray-500"
         />
       </div>
 
@@ -33,9 +33,9 @@
           type="email"
           id="email"
           placeholder="correo@ejemplo.com"
-          class="rounded-md border border-gray-600 bg-transparent px-4 py-3 text-white transition-colors outline-none"
+          class="peer form-control"
         />
-        <span class="text-sm text-pink-500">Ingresa un correo válido</span>
+        <span class="text-error">Ingresa un correo válido</span>
       </div>
 
       <!-- Campo Password -->
@@ -47,9 +47,9 @@
           minlength="8"
           maxlength="16"
           placeholder="Mínimo 8 caracteres"
-          class="rounded-md border border-gray-600 bg-transparent px-4 py-3 text-white transition-colors outline-none"
+          class="peer form-control"
         />
-        <span class="text-sm text-pink-500"
+        <span class="text-error"
           >Ingresa una contraseña válida de entre 8 y 16 caracteres</span
         >
       </div>
@@ -58,7 +58,7 @@
       <div class="flex justify-end">
         <button
           type="submit"
-          class="rounded-md bg-sky-500 px-6 py-3 font-semibold text-white transition-colors"
+          class="rounded-md bg-sky-500 px-6 py-3 font-semibold text-white transition-colors focus:ring focus:ring-blue-700 focus:ring-offset-4 focus:ring-offset-slate-900 focus:outline-none"
         >
           Save changes
         </button>
